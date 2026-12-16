@@ -11,6 +11,10 @@ AnBoWork 面向开发者与高频 AI 使用者提供跨平台桌面客户端（�
 - **按量 API 中转**：支持 OpenAI / Claude / Gemini 等主流模型按需按量调用，与订阅包、加速服务灵活配合。
 - **独立会话工作台**：集对话、代码辅助与定时任务于一体，会话环境相互独立，本地工作数据留存在用户电脑。
 
+## 开源工具
+
+- [`ai-api-check`](https://github.com/anbowork/ai-api-check)：零外部依赖 Node.js 命令行诊断工具，用于审计本地代理环境变量冲突（大小写覆盖、`https://` 误配、`socks5://` 与 Node.js `fetch` 差异、`NO_PROXY` 漏放行本机地址）并分段测量 Anthropic / OpenAI / Gemini 接口连通性与握手延迟（[中文说明](https://github.com/anbowork/ai-api-check/blob/main/README.zh.md)）。
+
 ## 官方入口与场景页
 
 - 官网首页：[https://www.anbowork.com/zh](https://www.anbowork.com/zh)
