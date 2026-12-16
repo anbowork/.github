@@ -13,7 +13,7 @@ AnBoWork 面向开发者与高频 AI 使用者提供跨平台桌面客户端（�
 
 ## 开源工具
 
-- [`ai-api-check`](https://github.com/anbowork/ai-api-check)（npm: [`@anbowork/ai-api-check`](https://www.npmjs.com/package/@anbowork/ai-api-check)）：零外部依赖 Node.js 命令行诊断工具，运行 `npx @anbowork/ai-api-check` 一键审计本地代理环境变量冲突（大小写覆盖、`https://` 误配、`socks5://` 与 Node.js `fetch` 差异、`NO_PROXY` 漏放行本机地址）并分段测量 Anthropic / OpenAI / Gemini 接口连通性与握手延迟（[中文说明](https://github.com/anbowork/ai-api-check/blob/main/README.zh.md)）。
+- [`ai-api-check`](https://github.com/anbowork/ai-api-check)（npm: [`@anbowork/ai-api-check`](https://www.npmjs.com/package/@anbowork/ai-api-check)）：零外部依赖 Node.js 命令行诊断工具，运行 `npx @anbowork/ai-api-check` 一键检查系统代理与终端同步状态、Claude/Codex 本地配置冲突，以及直连 / HTTP CONNECT / 原生 SOCKS5 到 Anthropic / OpenAI / Gemini 的分段握手延迟，并生成可复制的修复命令与脱敏 Markdown 报告（[中文说明](https://github.com/anbowork/ai-api-check/blob/main/README.zh.md)）。
 
 ## 官方入口与场景页
 
